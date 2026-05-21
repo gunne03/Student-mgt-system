@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+}
+/* Responsive */
+html,
+body{
+    overflow-x:hidden;
+}
+
+.container,
+.container-fluid{
+    padding-left:15px;
+    padding-right:15px;
+}
+
+img{
+    max-width:100%;
+}
+/* Table REsponsive */
+.table{
+    min-width:900px;
+}
+
+.table td,
+.table th{
+    vertical-align:middle;
+}
+/* Student image responsive */
+.student-img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    object-fit:cover;
+}
+/* Mobile Responsive */
+@media(max-width:768px){
+
+    h1{
+        font-size:28px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+    h3{
+        font-size:20px;
+    }
+
+    .card{
+        padding:20px !important;
+        border-radius:18px;
+    }
+
+    .table td,
+    .table th{
+        font-size:13px;
+        white-space:nowrap;
+    }
+
+    .navbar-nav{
+        margin-top:15px;
+    }
+
+}
+/* Small mobile devices */
+@media(max-width:576px){
+
+    .btn{
+        width:100%;
+    }
+
+    .student-img{
+        width:35px;
+        height:35px;
+    }
+
+}
+body{
+    background-color: #f5f6fa;
+    color: #2d3436
+}
+:root{
+    --primary:#7c3aed;
+    --primary-light:#a855f7;
+    --secondary:#f3f0ff;
+    --dark:#1e293b;
+    --gray:#64748b;
+    --white:#ffffff;
+    --border:#ececec;
+}
+/* Navbar */
+.navbar{
+    background: #fff !important;
+    border-bottom: 1px solid #eee;
+    padding: 16px 30px !important;
+}
+.navbar-brand{
+    font-weight: 700;
+    color: var(--primary) !important;
+    font-size: 24px;
+}
+.nav-link{
+    color: #555 !important;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+.nav-link:hover{
+    color:var(--primary) !important;
+}
+/* Buttons */
+.btn-primary,.btn-purple{
+    background: linear-gradient(135deg,#7c3aed,#a855f7);
+    border: none;
+    color: #fff;
+    border-radius: 12px;
+    padding: 10px 22px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.btn-primary:hover,.btn-purple:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(124,58,237,0.2);
+}
+.btn-danger{
+    border-radius: 10px;
+}
+/* Cards */
+.card{
+    border: none;
+    border-radius: 22px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    background: #fff;
+}
+/* Form Inputs */
+.form-control,.form-select{
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px;
+    height:50px
+}
+textarea.form-control{
+    height: auto;
+}
+.form-control:focus,.form-select:focus{
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 0.15rem rgba(124,58,237,0.15);
+}
+/* table */
+.table{
+    vertical-align:middle;
+}
+
+.table thead{
+    background:#f8f5ff;
+}
+
+.table thead th{
+    border:none;
+    color:#64748b;
+    font-size:14px;
+    padding:16px;
+}
+
+.table tbody tr{
+    transition:0.3s;
+}
+
+.table tbody tr:hover{
+    background:#faf7ff;
+}
+
+.table tbody td{
+    padding:16px;
+    border-color:#f1f1f1;
+}
+.add_btn{
+    text-decoration: none !important;
+    color: #ede9fe;
+    /* border: 1px solid #7c3aed; */
+    /* border-radius: 12px; */
+}
+/* Search Bar */
+.search-box{
+    position:relative;
+}
+.search-box input{
+    padding-left:40px;
+}
+.search-box i{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: #999;
+}
+/* Action Button */
+.action-btn{
+    width:38px;
+    height:38px;
+    border-radius:10px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    margin-right:5px;
+    transition:0.3s;
+}
+.edit-btn{
+    background:#ede9fe;
+    color:#7c3aed;
+}
+
+.delete-btn{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+.action-btn:hover{
+    transform:scale(1.1);
+}
+
+.pagination .page-link{
+    border:none;
+    margin:0 5px;
+    border-radius:10px;
+    color:#555;
+}
+
+.pagination .active .page-link{
+    background:#7c3aed;
+}
+/* student image */
+.student-img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-right:10px;
+}
+/* Login */
+.login-body{
+    background:linear-gradient(135deg,#7c3aed,#a855f7);
+}
+
+.login-card{
+    border-radius:25px;
+    padding:40px;
+}
